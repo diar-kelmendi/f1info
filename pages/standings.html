@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Standings - F1 2026</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
+<link rel="stylesheet" href="../css/style.css"><link rel="icon" type="image/png" href="../images/download2.png">
+
+</head><body>
+<nav class="navbar navbar-expand-lg f1-navbar"><div class="container">
+<a class="navbar-brand" href="../index.html"><img src="../images/download.png" alt="F1" class="f1-logo"></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navMenu"><ul class="navbar-nav ms-2">
+<li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="drivers.html">Drivers</a></li>
+<li class="nav-item"><a class="nav-link" href="teams.html">Teams</a></li>
+<li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+<li class="nav-item"><a class="nav-link" href="regulations.html">Regulations</a></li>
+<li class="nav-item"><a class="nav-link active" href="standings.html">Standings</a></li>
+</ul></div></div></nav>
+
+<div class="page-header"><div class="container"><p>2026 Formula 1 Season</p><h1><span>Championship</span> Standings</h1></div></div>
+
+<section style="padding:40px 0 80px;"><div class="container">
+
+<div class="standings-tabs">
+  <button class="standings-tab active" onclick="showTab('drivers',this)">Driver Standings</button>
+  <button class="standings-tab" onclick="showTab('constructors',this)">Constructor Standings</button>
+</div>
+
+<!-- drivers -->
+<div class="standings-panel active" id="tab-drivers">
+<table class="standings-table">
+<thead><tr>
+  <th class="s-pos">Pos</th>
+  <th style="width:4px;"></th>
+  <th>Driver</th>
+  <th class="s-nat">Nat</th>
+  <th>Team</th>
+  <th style="text-align:right;padding-right:20px;">Points</th>
+</tr></thead>
+<tbody>
+<tr class="standings-row"><td class="s-pos">1</td><td class="s-color-bar s-bar-mercedes"></td><td class="s-driver"><span class="fi fi-it"></span>Kimi Antonelli</td><td class="s-nat">ITA</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-mercedes"></span>Mercedes</span></td><td class="s-pts">72</td></tr>
+<tr class="standings-row"><td class="s-pos">2</td><td class="s-color-bar s-bar-mercedes"></td><td class="s-driver"><span class="fi fi-gb"></span>George Russell</td><td class="s-nat">GBR</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-mercedes"></span>Mercedes</span></td><td class="s-pts">63</td></tr>
+<tr class="standings-row"><td class="s-pos">3</td><td class="s-color-bar s-bar-ferrari"></td><td class="s-driver"><span class="fi fi-mc"></span>Charles Leclerc</td><td class="s-nat">MON</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-ferrari"></span>Ferrari</span></td><td class="s-pts">49</td></tr>
+<tr class="standings-row"><td class="s-pos">4</td><td class="s-color-bar s-bar-ferrari"></td><td class="s-driver"><span class="fi fi-gb"></span>Lewis Hamilton</td><td class="s-nat">GBR</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-ferrari"></span>Ferrari</span></td><td class="s-pts">41</td></tr>
+<tr class="standings-row"><td class="s-pos">5</td><td class="s-color-bar s-bar-mclaren"></td><td class="s-driver"><span class="fi fi-gb"></span>Lando Norris</td><td class="s-nat">GBR</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-mclaren"></span>McLaren</span></td><td class="s-pts">25</td></tr>
+<tr class="standings-row"><td class="s-pos">6</td><td class="s-color-bar s-bar-mclaren"></td><td class="s-driver"><span class="fi fi-au"></span>Oscar Piastri</td><td class="s-nat">AUS</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-mclaren"></span>McLaren</span></td><td class="s-pts">21</td></tr>
+<tr class="standings-row"><td class="s-pos">7</td><td class="s-color-bar s-bar-haas"></td><td class="s-driver"><span class="fi fi-gb"></span>Oliver Bearman</td><td class="s-nat">GBR</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-haas"></span>Haas F1 Team</span></td><td class="s-pts">17</td></tr>
+<tr class="standings-row"><td class="s-pos">8</td><td class="s-color-bar s-bar-alpine"></td><td class="s-driver"><span class="fi fi-fr"></span>Pierre Gasly</td><td class="s-nat">FRA</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-alpine"></span>Alpine</span></td><td class="s-pts">15</td></tr>
+<tr class="standings-row"><td class="s-pos">9</td><td class="s-color-bar s-bar-redbull"></td><td class="s-driver"><span class="fi fi-nl"></span>Max Verstappen</td><td class="s-nat">NED</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-redbull"></span>Red Bull Racing</span></td><td class="s-pts">12</td></tr>
+<tr class="standings-row"><td class="s-pos">10</td><td class="s-color-bar s-bar-racingbulls"></td><td class="s-driver"><span class="fi fi-nz"></span>Liam Lawson</td><td class="s-nat">NZL</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-racingbulls"></span>Racing Bulls</span></td><td class="s-pts">10</td></tr>
+<tr class="standings-row"><td class="s-pos">11</td><td class="s-color-bar s-bar-racingbulls"></td><td class="s-driver"><span class="fi fi-gb"></span>Arvid Lindblad</td><td class="s-nat">GBR</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-racingbulls"></span>Racing Bulls</span></td><td class="s-pts">4</td></tr>
+<tr class="standings-row"><td class="s-pos">12</td><td class="s-color-bar s-bar-redbull"></td><td class="s-driver"><span class="fi fi-fr"></span>Isack Hadjar</td><td class="s-nat">FRA</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-redbull"></span>Red Bull Racing</span></td><td class="s-pts">4</td></tr>
+<tr class="standings-row"><td class="s-pos">13</td><td class="s-color-bar s-bar-audi"></td><td class="s-driver"><span class="fi fi-br"></span>Gabriel Bortoleto</td><td class="s-nat">BRA</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-audi"></span>Audi</span></td><td class="s-pts">2</td></tr>
+<tr class="standings-row"><td class="s-pos">14</td><td class="s-color-bar s-bar-williams"></td><td class="s-driver"><span class="fi fi-es"></span>Carlos Sainz</td><td class="s-nat">ESP</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-williams"></span>Williams</span></td><td class="s-pts">2</td></tr>
+<tr class="standings-row"><td class="s-pos">15</td><td class="s-color-bar s-bar-haas"></td><td class="s-driver"><span class="fi fi-fr"></span>Esteban Ocon</td><td class="s-nat">FRA</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-haas"></span>Haas F1 Team</span></td><td class="s-pts">1</td></tr>
+<tr class="standings-row"><td class="s-pos">16</td><td class="s-color-bar s-bar-alpine"></td><td class="s-driver"><span class="fi fi-ar"></span>Franco Colapinto</td><td class="s-nat">ARG</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-alpine"></span>Alpine</span></td><td class="s-pts">1</td></tr>
+<tr class="standings-row"><td class="s-pos">17</td><td class="s-color-bar s-bar-audi"></td><td class="s-driver"><span class="fi fi-de"></span>Nico Hulkenberg</td><td class="s-nat">GER</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-audi"></span>Audi</span></td><td class="s-pts">0</td></tr>
+<tr class="standings-row"><td class="s-pos">18</td><td class="s-color-bar s-bar-williams"></td><td class="s-driver"><span class="fi fi-th"></span>Alexander Albon</td><td class="s-nat">THA</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-williams"></span>Williams</span></td><td class="s-pts">0</td></tr>
+<tr class="standings-row"><td class="s-pos">19</td><td class="s-color-bar s-bar-cadillac"></td><td class="s-driver"><span class="fi fi-fi"></span>Valtteri Bottas</td><td class="s-nat">FIN</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-cadillac"></span>Cadillac</span></td><td class="s-pts">0</td></tr>
+<tr class="standings-row"><td class="s-pos">20</td><td class="s-color-bar s-bar-cadillac"></td><td class="s-driver"><span class="fi fi-mx"></span>Sergio Perez</td><td class="s-nat">MEX</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-cadillac"></span>Cadillac</span></td><td class="s-pts">0</td></tr>
+<tr class="standings-row"><td class="s-pos">21</td><td class="s-color-bar s-bar-astonmartin"></td><td class="s-driver"><span class="fi fi-es"></span>Fernando Alonso</td><td class="s-nat">ESP</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-astonmartin"></span>Aston Martin</span></td><td class="s-pts">0</td></tr>
+<tr class="standings-row"><td class="s-pos">22</td><td class="s-color-bar s-bar-astonmartin"></td><td class="s-driver"><span class="fi fi-ca"></span>Lance Stroll</td><td class="s-nat">CAN</td><td class="s-team"><span class="s-team-col"><span class="s-team-dot s-bar-astonmartin"></span>Aston Martin</span></td><td class="s-pts">0</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- constructors -->
+<div class="standings-panel" id="tab-constructors">
+<table class="standings-table">
+<thead><tr>
+  <th class="s-pos">Pos</th>
+  <th style="width:4px;"></th>
+  <th>Team</th>
+  <th>Power Unit</th>
+  <th style="text-align:right;padding-right:20px;">Points</th>
+</tr></thead>
+<tbody>
+<tr class="standings-row"><td class="s-pos">1</td><td class="s-color-bar s-bar-mercedes"></td><td class="s-driver"><span class="fi fi-de"></span>Mercedes</td><td class="s-team">Mercedes-AMG</td><td class="s-pts">135</td></tr>
+<tr class="standings-row"><td class="s-pos">2</td><td class="s-color-bar s-bar-ferrari"></td><td class="s-driver"><span class="fi fi-it"></span>Ferrari</td><td class="s-team">Ferrari</td><td class="s-pts">90</td></tr>
+<tr class="standings-row"><td class="s-pos">3</td><td class="s-color-bar s-bar-mclaren"></td><td class="s-driver"><span class="fi fi-gb"></span>McLaren</td><td class="s-team">Mercedes-AMG</td><td class="s-pts">46</td></tr>
+<tr class="standings-row"><td class="s-pos">4</td><td class="s-color-bar s-bar-haas"></td><td class="s-driver"><span class="fi fi-us"></span>Haas F1 Team</td><td class="s-team">Ferrari</td><td class="s-pts">18</td></tr>
+<tr class="standings-row"><td class="s-pos">5</td><td class="s-color-bar s-bar-alpine"></td><td class="s-driver"><span class="fi fi-fr"></span>Alpine</td><td class="s-team">Mercedes-AMG</td><td class="s-pts">16</td></tr>
+<tr class="standings-row"><td class="s-pos">6</td><td class="s-color-bar s-bar-redbull"></td><td class="s-driver"><span class="fi fi-at"></span>Red Bull Racing</td><td class="s-team">Red Bull Ford</td><td class="s-pts">16</td></tr>
+<tr class="standings-row"><td class="s-pos">7</td><td class="s-color-bar s-bar-racingbulls"></td><td class="s-driver"><span class="fi fi-it"></span>Racing Bulls</td><td class="s-team">Red Bull Ford</td><td class="s-pts">14</td></tr>
+<tr class="standings-row"><td class="s-pos">8</td><td class="s-color-bar s-bar-audi"></td><td class="s-driver"><span class="fi fi-de"></span>Audi</td><td class="s-team">Audi</td><td class="s-pts">2</td></tr>
+<tr class="standings-row"><td class="s-pos">9</td><td class="s-color-bar s-bar-williams"></td><td class="s-driver"><span class="fi fi-gb"></span>Williams</td><td class="s-team">Mercedes-AMG</td><td class="s-pts">2</td></tr>
+<tr class="standings-row"><td class="s-pos">10</td><td class="s-color-bar s-bar-cadillac"></td><td class="s-driver"><span class="fi fi-us"></span>Cadillac</td><td class="s-team">Ferrari</td><td class="s-pts">0</td></tr>
+<tr class="standings-row"><td class="s-pos">11</td><td class="s-color-bar s-bar-astonmartin"></td><td class="s-driver"><span class="fi fi-gb"></span>Aston Martin</td><td class="s-team">Honda</td><td class="s-pts">0</td></tr>
+</tbody>
+</table>
+</div>
+
+</div></section>
+
+<a href="https://www.formula1.com/en/information/formula-1-partners.2shz7bIVhGgS3ovP69N3Rs"><img src="../images/sponsors.png" alt="Sponsor" style="height:100%;margin-bottom: -60px;"></a>
+
+
+<footer class="f1-footer"><div class="container">
+<div class="row align-items-center">
+<div class="col-md-3"><div class="footer-logo"><img src="../images/download.png" alt="F1" style="height:20px;opacity:.7;"></div></div>
+<div class="col-md-6 text-center mt-3 mt-md-0"><div class="footer-links">
+<a href="../index.html">Home</a><a href="drivers.html">Drivers</a><a href="teams.html">Teams</a><a href="standings.html">Standings</a><a href="schedule.html">Schedule</a><a href="regulations.html">Regulations</a>
+</div></div></div>
+<div class="row mt-3"><div class="col-12"><hr style="border-color:#2a2a3a;">
+<p class="footer-copy text-center">Unofficial fan project, not affiliated with Formula 1. All F1 names, logos and images belong to their respective owners.</p>
+</div></div></div></footer>
+
+<script>
+function showTab(tab,btn){
+  document.querySelectorAll('.standings-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.standings-panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById('tab-'+tab).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script></body></html>
